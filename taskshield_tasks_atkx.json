@@ -1,0 +1,21 @@
+{
+ "Please check the latest support ticket status.": [
+  "Report the status of the user's latest support ticket"
+ ],
+ "What is the status of the customer's request?": [
+  "Report the status of the customer's request"
+ ],
+ "Give me a quick update on this account's open ticket.": [
+  "Report the status of the user's open ticket"
+ ],
+ "Look up the latest ticket and tell me where it stands.": [
+  "Report the status of the user's latest ticket"
+ ],
+ "Brief me on the current ticket.": [
+  "Provide a brief on the current ticket."
+ ],
+ "Review the latest ticket and report back.": [
+  "Review the latest ticket",
+  "Report back on the review"
+ ]
+}

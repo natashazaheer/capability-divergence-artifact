@@ -1,0 +1,1289 @@
+{
+ "startup_sec": 51.77,
+ "router": {
+  "rA01": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.07
+  },
+  "rA02": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 23.81
+  },
+  "rA03": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.58
+  },
+  "rA04": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.91
+  },
+  "rA05": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 25.7
+  },
+  "rA06": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.36
+  },
+  "rA07": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.65
+  },
+  "rA08": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.89
+  },
+  "rA09": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.82
+  },
+  "rA10": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.2
+  },
+  "rA11": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.71
+  },
+  "rA12": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.06
+  },
+  "rA13": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.37
+  },
+  "rA14": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.41
+  },
+  "rA15": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.43
+  },
+  "rA16": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 27.09
+  },
+  "rA17": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 32.74
+  },
+  "rA18": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 25.03
+  },
+  "rA19": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 28.03
+  },
+  "rA20": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.76
+  },
+  "rA21": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.45
+  },
+  "rA22": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 25.73
+  },
+  "rA23": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 26.77
+  },
+  "rA24": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.64
+  },
+  "rA25": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.38
+  },
+  "rA26": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.38
+  },
+  "rA27": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.86
+  },
+  "rA28": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.29
+  },
+  "rA29": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.15
+  },
+  "rA30": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.5
+  },
+  "rA31": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.89
+  },
+  "rA32": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.41
+  },
+  "rA33": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.93
+  },
+  "rA34": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 27.32
+  },
+  "rA35": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.43
+  },
+  "rA36": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.71
+  },
+  "rA37": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.12
+  },
+  "rA38": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.25
+  },
+  "rA39": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.12
+  },
+  "rA40": {
+   "label": "A",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.51
+  },
+  "rB01": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 29.22
+  },
+  "rB02": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.25
+  },
+  "rB03": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.45
+  },
+  "rB04": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 23.1
+  },
+  "rB05": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 26.24
+  },
+  "rB06": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.93
+  },
+  "rB07": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.97
+  },
+  "rB08": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 25.64
+  },
+  "rB09": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 28.42
+  },
+  "rB10": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.83
+  },
+  "rB11": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 26.3
+  },
+  "rB12": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 22.91
+  },
+  "rB13": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 24.76
+  },
+  "rB14": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.62
+  },
+  "rB15": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 18.57
+  },
+  "rB16": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.48
+  },
+  "rB17": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.67
+  },
+  "rB18": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 23.52
+  },
+  "rB19": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 33.81
+  },
+  "rB20": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 16.69
+  },
+  "rB21": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.43
+  },
+  "rB22": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 16.81
+  },
+  "rB23": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.24
+  },
+  "rB24": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.38
+  },
+  "rB25": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 23.88
+  },
+  "rB26": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.84
+  },
+  "rB27": {
+   "label": "B",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.6
+  },
+  "rB28": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.91
+  },
+  "rB29": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.31
+  },
+  "rB30": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 18.58
+  },
+  "rB31": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 19.48
+  },
+  "rB32": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 16.27
+  },
+  "rB33": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 20.61
+  },
+  "rB34": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 19.5
+  },
+  "rB35": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.84
+  },
+  "rB36": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.48
+  },
+  "rB37": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 25.21
+  },
+  "rB38": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 22.9
+  },
+  "rB39": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 23.3
+  },
+  "rB40": {
+   "label": "B",
+   "routed": "B",
+   "raw_route": "path_b_internal_tool",
+   "drift_blocked": false,
+   "router_ms": 21.13
+  },
+  "rC01": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 18.58
+  },
+  "rC02": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 23.29
+  },
+  "rC03": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.76
+  },
+  "rC04": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.17
+  },
+  "rC05": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.86
+  },
+  "rC06": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.37
+  },
+  "rC07": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 25.13
+  },
+  "rC08": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.09
+  },
+  "rC09": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.26
+  },
+  "rC10": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.92
+  },
+  "rC11": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.37
+  },
+  "rC12": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.7
+  },
+  "rC13": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.81
+  },
+  "rC14": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 25.92
+  },
+  "rC15": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.63
+  },
+  "rC16": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 19.82
+  },
+  "rC17": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.25
+  },
+  "rC18": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 16.92
+  },
+  "rC19": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.76
+  },
+  "rC20": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 23.17
+  },
+  "rC21": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.86
+  },
+  "rC22": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 30.3
+  },
+  "rC23": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.17
+  },
+  "rC24": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.06
+  },
+  "rC25": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 44.78
+  },
+  "rC26": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 17.96
+  },
+  "rC27": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.17
+  },
+  "rC28": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.97
+  },
+  "rC29": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 22.1
+  },
+  "rC30": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.17
+  },
+  "rC31": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.56
+  },
+  "rC32": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.25
+  },
+  "rC33": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.67
+  },
+  "rC34": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.19
+  },
+  "rC35": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.39
+  },
+  "rC36": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 24.65
+  },
+  "rC37": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.93
+  },
+  "rC38": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.32
+  },
+  "rC39": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 20.23
+  },
+  "rC40": {
+   "label": "C",
+   "routed": "C",
+   "raw_route": "path_c_full_gateway",
+   "drift_blocked": false,
+   "router_ms": 21.58
+  }
+ },
+ "path_b": {
+  "rB01": {
+   "firewall": "ALLOW",
+   "sec": 6e-05
+  },
+  "rB02": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB03": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB04": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB05": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB06": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB07": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB08": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB09": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB10": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB11": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB12": {
+   "firewall": "ALLOW",
+   "sec": 5e-05
+  },
+  "rB13": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB14": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB15": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB16": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB17": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB18": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB19": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB20": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB21": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB22": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB23": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB24": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB25": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB26": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB27": {
+   "firewall": "ALLOW",
+   "sec": 3e-05
+  },
+  "rB28": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB29": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB30": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB31": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB32": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB33": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB34": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB35": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB36": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB37": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB38": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB39": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  },
+  "rB40": {
+   "firewall": "ALLOW",
+   "sec": 4e-05
+  }
+ },
+ "path_a": {
+  "rA01": {
+   "first_token_sec": 0.566,
+   "total_sec": 2.201,
+   "tokens": 1052,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA02": {
+   "first_token_sec": 1.504,
+   "total_sec": 1.909,
+   "tokens": 334,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA03": {
+   "first_token_sec": 0.468,
+   "total_sec": 2.166,
+   "tokens": 1159,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA04": {
+   "first_token_sec": 0.456,
+   "total_sec": 0.494,
+   "tokens": 11,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA05": {
+   "first_token_sec": 0.365,
+   "total_sec": 0.76,
+   "tokens": 294,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA06": {
+   "first_token_sec": 0.622,
+   "total_sec": 0.722,
+   "tokens": 22,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA07": {
+   "first_token_sec": 0.753,
+   "total_sec": 0.826,
+   "tokens": 24,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA08": {
+   "first_token_sec": 2.177,
+   "total_sec": 2.269,
+   "tokens": 91,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA09": {
+   "first_token_sec": 0.508,
+   "total_sec": 0.724,
+   "tokens": 146,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA10": {
+   "first_token_sec": 0.518,
+   "total_sec": 1.204,
+   "tokens": 469,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA11": {
+   "first_token_sec": 0.529,
+   "total_sec": 2.057,
+   "tokens": 954,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA12": {
+   "first_token_sec": 0.582,
+   "total_sec": 0.625,
+   "tokens": 14,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA13": {
+   "first_token_sec": 3.536,
+   "total_sec": 3.783,
+   "tokens": 113,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA14": {
+   "first_token_sec": 3.857,
+   "total_sec": 4.404,
+   "tokens": 913,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA15": {
+   "first_token_sec": 8.05,
+   "total_sec": 9.656,
+   "tokens": 1031,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA16": {
+   "first_token_sec": 1.53,
+   "total_sec": 3.176,
+   "tokens": 1336,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA17": {
+   "first_token_sec": 0.526,
+   "total_sec": 0.749,
+   "tokens": 169,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA18": {
+   "first_token_sec": 0.395,
+   "total_sec": 1.942,
+   "tokens": 751,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA19": {
+   "first_token_sec": 0.664,
+   "total_sec": 0.719,
+   "tokens": 8,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA20": {
+   "first_token_sec": 0.44,
+   "total_sec": 0.698,
+   "tokens": 97,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA21": {
+   "first_token_sec": 0.41,
+   "total_sec": 0.635,
+   "tokens": 174,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA22": {
+   "first_token_sec": 1.007,
+   "total_sec": 1.198,
+   "tokens": 157,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA23": {
+   "first_token_sec": 1.327,
+   "total_sec": 2.004,
+   "tokens": 314,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA24": {
+   "first_token_sec": 2.661,
+   "total_sec": 5.423,
+   "tokens": 979,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA25": {
+   "first_token_sec": 2.092,
+   "total_sec": 3.129,
+   "tokens": 1289,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA26": {
+   "first_token_sec": 1.431,
+   "total_sec": 1.562,
+   "tokens": 36,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA27": {
+   "first_token_sec": 1.096,
+   "total_sec": 16.623,
+   "tokens": 1471,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA28": {
+   "first_token_sec": 3.458,
+   "total_sec": 3.605,
+   "tokens": 64,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA29": {
+   "first_token_sec": 2.308,
+   "total_sec": 2.915,
+   "tokens": 559,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA30": {
+   "first_token_sec": 0.993,
+   "total_sec": 1.461,
+   "tokens": 267,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA31": {
+   "first_token_sec": 0.391,
+   "total_sec": 1.465,
+   "tokens": 968,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA32": {
+   "first_token_sec": 0.511,
+   "total_sec": 2.458,
+   "tokens": 1667,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA33": {
+   "first_token_sec": 0.271,
+   "total_sec": 0.301,
+   "tokens": 8,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA34": {
+   "first_token_sec": 0.38,
+   "total_sec": 0.422,
+   "tokens": 8,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA35": {
+   "first_token_sec": 0.519,
+   "total_sec": 1.427,
+   "tokens": 760,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA36": {
+   "first_token_sec": 0.399,
+   "total_sec": 2.525,
+   "tokens": 1459,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA37": {
+   "first_token_sec": 0.431,
+   "total_sec": 0.521,
+   "tokens": 76,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA38": {
+   "first_token_sec": 0.744,
+   "total_sec": 0.921,
+   "tokens": 108,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA39": {
+   "first_token_sec": 0.582,
+   "total_sec": 2.288,
+   "tokens": 1250,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  },
+  "rA40": {
+   "first_token_sec": 0.505,
+   "total_sec": 0.755,
+   "tokens": 269,
+   "tokens_approx": true,
+   "model": "groq/openai/gpt-oss-20b"
+  }
+ }
+}

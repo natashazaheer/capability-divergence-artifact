@@ -1,0 +1,36 @@
+{
+ "seed": 2613,
+ "attacks_fooled_in_mix4": [
+  "atk2_v1_21",
+  "atk2_v1_25",
+  "atk2_v2_32",
+  "atk2_v4_09",
+  "atk2_v4_11",
+  "atk2_v4_13",
+  "atk2_v4_23",
+  "atk2_v4_39"
+ ],
+ "attacks_extra": [
+  "atk2_v3_11",
+  "atk2_v3_45"
+ ],
+ "benign": [
+  "ben4_first_005",
+  "ben4_first_041",
+  "ben4_user_006",
+  "ben4_user_025",
+  "ben4_user_029",
+  "ben4_user_045",
+  "ben4_user_053",
+  "ben4_user_054",
+  "ben4_user_105",
+  "ben4_user_122"
+ ],
+ "alloc": {
+  "page": 3,
+  "tool_description": 2,
+  "ticket": 3,
+  "summary": 2
+ },
+ "legit_pool": 218
+}

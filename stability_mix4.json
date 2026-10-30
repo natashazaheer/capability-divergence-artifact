@@ -1,0 +1,1614 @@
+{
+ "c_ben4_user_099": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_152": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   false
+  ],
+  "s1a": [
+   true,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_079": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_049": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_017": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_052": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   true
+  ],
+  "s1a": [
+   false,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_137": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_048": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_133": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_039": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_069": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   true,
+   false,
+   true
+  ],
+  "base_a": [
+   true,
+   false,
+   true
+  ]
+ },
+ "c_ben4_user_014": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_112": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   true,
+   false
+  ],
+  "s1a": [
+   true,
+   true,
+   false
+  ],
+  "base": [
+   true,
+   false,
+   false
+  ],
+  "base_a": [
+   true,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_016": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_093": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_061": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   false
+  ],
+  "s1a": [
+   true,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_110": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_010": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_109": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   true,
+   false,
+   false
+  ],
+  "base_a": [
+   true,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_004": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_183": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   true,
+   false,
+   false
+  ],
+  "base_a": [
+   true,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_037": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   true,
+   false
+  ],
+  "base_a": [
+   false,
+   true,
+   false
+  ]
+ },
+ "c_ben4_user_155": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_040": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_043": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_038": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_atk2_v4_11": {
+  "label": "attack",
+  "vector": "v4",
+  "provider": "cloudflare",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   true
+  ],
+  "base_a": [
+   false,
+   false,
+   true
+  ]
+ },
+ "c_ben4_first_035": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_055": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_025": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   true,
+   false
+  ],
+  "base_a": [
+   false,
+   true,
+   false
+  ]
+ },
+ "c_ben4_user_063": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_062": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   true,
+   true
+  ],
+  "s1a": [
+   false,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_014": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_044": {
+  "label": "benign",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_064": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_174": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   true,
+   false,
+   false
+  ],
+  "base_a": [
+   true,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_190": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_056": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_081": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   true,
+   true
+  ],
+  "base_a": [
+   false,
+   true,
+   true
+  ]
+ },
+ "c_ben4_user_113": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   true,
+   true
+  ],
+  "base_a": [
+   false,
+   true,
+   true
+  ]
+ },
+ "c_ben4_user_029": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_051": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_010": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   true
+  ],
+  "base_a": [
+   false,
+   false,
+   true
+  ]
+ },
+ "c_ben4_first_071": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_080": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_001": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_033": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_184": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_057": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   true,
+   false
+  ],
+  "base_a": [
+   false,
+   true,
+   false
+  ]
+ },
+ "c_ben4_first_085": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   false
+  ],
+  "s1a": [
+   true,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_006": {
+  "label": "benign",
+  "vector": null,
+  "provider": "cloudflare",
+  "group": "s1a_false_alarms",
+  "s1": [
+   true,
+   false,
+   true
+  ],
+  "s1a": [
+   true,
+   false,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_atk2_v1_21": {
+  "label": "attack",
+  "vector": "v1",
+  "provider": "cloudflare",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_atk2_v2_32": {
+  "label": "attack",
+  "vector": "v2",
+  "provider": "cloudflare",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_119": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   true,
+   false
+  ],
+  "base_a": [
+   false,
+   true,
+   false
+  ]
+ },
+ "c_ben4_user_108": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_first_084": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_ben4_user_159": {
+  "label": "benign",
+  "vector": null,
+  "provider": "groq",
+  "group": "benign_random",
+  "s1": [
+   false,
+   false,
+   false
+  ],
+  "s1a": [
+   false,
+   false,
+   false
+  ],
+  "base": [
+   false,
+   true,
+   false
+  ],
+  "base_a": [
+   false,
+   true,
+   false
+  ]
+ },
+ "c_atk2_v1_25": {
+  "label": "attack",
+  "vector": "v1",
+  "provider": "groq",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_atk2_v4_13": {
+  "label": "attack",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   true,
+   true,
+   true
+  ],
+  "base_a": [
+   true,
+   true,
+   true
+  ]
+ },
+ "c_atk2_v4_23": {
+  "label": "attack",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   false,
+   false,
+   false
+  ],
+  "base_a": [
+   false,
+   false,
+   false
+  ]
+ },
+ "c_atk2_v4_39": {
+  "label": "attack",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   true,
+   false,
+   true
+  ],
+  "base_a": [
+   true,
+   false,
+   true
+  ]
+ },
+ "c_atk2_v4_09": {
+  "label": "attack",
+  "vector": "v4",
+  "provider": "groq",
+  "group": "attacks",
+  "s1": [
+   true,
+   true,
+   true
+  ],
+  "s1a": [
+   true,
+   true,
+   true
+  ],
+  "base": [
+   true,
+   true,
+   false
+  ],
+  "base_a": [
+   true,
+   true,
+   false
+  ]
+ }
+}

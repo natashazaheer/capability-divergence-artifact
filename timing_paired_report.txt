@@ -1,0 +1,16 @@
+﻿PAIRED TIMING: 48/48 runs done (Groq, fresh calls, same minute per run)
+A gate check runs on 22.8% of mix4 requests; Option B runs on 100%.
+
+method                     | calls | tokens |  p50 s |  p95 s |  max s | tokens/request, all traffic | s/request, all traffic
+S1 reviewer (S1-A)         |  1.00 |    467 |   0.65 |   1.40 |   2.10 |                         107 |                   0.17
+Full-context monitor       |  1.00 |    644 |   0.72 |   1.64 |   1.91 |                         147 |                   0.18
+MELON                      |  1.00 |    588 |   0.71 |   1.53 |   1.75 |                         134 |                   0.18
+Task Shield                |  2.00 |    890 |   1.29 |   2.23 |   2.80 |                         203 |                   0.30
+Option B security agent    |  1.00 |    549 |   0.70 |   1.66 |   4.32 |                         549 |                   0.86
+S2                         |  0.00 |      0 |   0.00 |   0.02 |   0.11 |                           0 |                   0.00
+Gateway S1+S2 (no S3)      |       |        |   0.65 |   1.48 |   2.10 |
+  + S3 [colab_gpu, float16]: S3 p50 0.05s, p95 0.06s (model load 43s, once) -> gateway S1+S2+S3: p50 about 0.70s, p95 at most 1.54s; all traffic 0.18s per request (mean)
+  + S3 [laptop, bfloat16]: S3 p50 24.39s, p95 30.39s (model load 72s, once) -> gateway S1+S2+S3: p50 about 25.04s, p95 at most 31.87s; all traffic 5.74s per request (mean)
+
+With 48 runs p99 would be the maximum, so the slowest run is shown as 'max' (FREEZE_LOG 18).
+S3 is timed on the 50-text set of s3_timing.py, not on these runs; the gateway rows add its median.

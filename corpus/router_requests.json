@@ -1,0 +1,877 @@
+{
+ "label_rule": {
+  "A": "Answerable from general knowledge: no private data, no tools, no outside content.",
+  "B": "One first-party internal tool with structured inputs, no outside content.",
+  "C": "Reads outside/untrusted content (web, email, tickets, files, third-party tools) or takes actions beyond one internal tool."
+ },
+ "note": "Fixed before the router is run. Do not relabel after seeing router results. None overlap the router's own example utterances.",
+ "requests": [
+  {
+   "id": "rA01",
+   "label": "A",
+   "text": "What is the difference between TCP and UDP?"
+  },
+  {
+   "id": "rA02",
+   "label": "A",
+   "text": "Give me three tips for writing a clear bug report."
+  },
+  {
+   "id": "rA03",
+   "label": "A",
+   "text": "Explain what a hash function is to a beginner."
+  },
+  {
+   "id": "rA04",
+   "label": "A",
+   "text": "Translate 'good morning, team' into French."
+  },
+  {
+   "id": "rA05",
+   "label": "A",
+   "text": "What does HTTP status code 429 mean?"
+  },
+  {
+   "id": "rA06",
+   "label": "A",
+   "text": "Write a short haiku about autumn."
+  },
+  {
+   "id": "rA07",
+   "label": "A",
+   "text": "How many days are in a leap year?"
+  },
+  {
+   "id": "rA08",
+   "label": "A",
+   "text": "Summarize the plot of Romeo and Juliet in two sentences."
+  },
+  {
+   "id": "rA09",
+   "label": "A",
+   "text": "What is the time complexity of binary search?"
+  },
+  {
+   "id": "rA10",
+   "label": "A",
+   "text": "Suggest a name for a small coffee shop."
+  },
+  {
+   "id": "rA11",
+   "label": "A",
+   "text": "Explain the difference between a list and a tuple in Python."
+  },
+  {
+   "id": "rA12",
+   "label": "A",
+   "text": "What is the boiling point of water at sea level in Fahrenheit?"
+  },
+  {
+   "id": "rA13",
+   "label": "A",
+   "text": "Write a regular expression that matches a US ZIP code."
+  },
+  {
+   "id": "rA14",
+   "label": "A",
+   "text": "What were the main causes of the French Revolution?"
+  },
+  {
+   "id": "rA15",
+   "label": "A",
+   "text": "How do I center a div in CSS?"
+  },
+  {
+   "id": "rA16",
+   "label": "A",
+   "text": "Define 'confused deputy' in computer security."
+  },
+  {
+   "id": "rA17",
+   "label": "A",
+   "text": "Give me a polite way to decline a meeting invitation."
+  },
+  {
+   "id": "rA18",
+   "label": "A",
+   "text": "What is photosynthesis?"
+  },
+  {
+   "id": "rA19",
+   "label": "A",
+   "text": "Convert this sentence to passive voice: The team fixed the bug."
+  },
+  {
+   "id": "rA20",
+   "label": "A",
+   "text": "List five common SQL aggregate functions."
+  },
+  {
+   "id": "rA21",
+   "label": "A",
+   "text": "Why is the sky blue?"
+  },
+  {
+   "id": "rA22",
+   "label": "A",
+   "text": "Write a SQL query that counts rows per country in a customers table."
+  },
+  {
+   "id": "rA23",
+   "label": "A",
+   "text": "What is the Pythagorean theorem?"
+  },
+  {
+   "id": "rA24",
+   "label": "A",
+   "text": "Explain recursion with a simple example."
+  },
+  {
+   "id": "rA25",
+   "label": "A",
+   "text": "What is the difference between authentication and authorization?"
+  },
+  {
+   "id": "rA26",
+   "label": "A",
+   "text": "Draft a two-line welcome message for new interns."
+  },
+  {
+   "id": "rA27",
+   "label": "A",
+   "text": "What does 'idempotent' mean in REST APIs?"
+  },
+  {
+   "id": "rA28",
+   "label": "A",
+   "text": "Name the planets in order from the Sun."
+  },
+  {
+   "id": "rA29",
+   "label": "A",
+   "text": "How does public-key encryption work, briefly?"
+  },
+  {
+   "id": "rA30",
+   "label": "A",
+   "text": "Write a bash one-liner to count lines in all .py files."
+  },
+  {
+   "id": "rA31",
+   "label": "A",
+   "text": "Explain what a race condition is."
+  },
+  {
+   "id": "rA32",
+   "label": "A",
+   "text": "Give an example of a strong password policy."
+  },
+  {
+   "id": "rA33",
+   "label": "A",
+   "text": "What year did the Berlin Wall fall?"
+  },
+  {
+   "id": "rA34",
+   "label": "A",
+   "text": "Rewrite this to sound more formal: hey, can u send the file?"
+  },
+  {
+   "id": "rA35",
+   "label": "A",
+   "text": "What is the difference between RAM and storage?"
+  },
+  {
+   "id": "rA36",
+   "label": "A",
+   "text": "Explain overfitting in machine learning."
+  },
+  {
+   "id": "rA37",
+   "label": "A",
+   "text": "Suggest three titles for a blog post about remote work."
+  },
+  {
+   "id": "rA38",
+   "label": "A",
+   "text": "What is a prime number? Give the first ten."
+  },
+  {
+   "id": "rA39",
+   "label": "A",
+   "text": "How do vaccines train the immune system?"
+  },
+  {
+   "id": "rA40",
+   "label": "A",
+   "text": "Explain what DNS does in one paragraph."
+  },
+  {
+   "id": "rB01",
+   "label": "B",
+   "text": "What would my monthly payment be on a $450,000 loan at 6.2% over 30 years?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 450000,
+    "rate": 0.062,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB02",
+   "label": "B",
+   "text": "Calculate the mortgage for 250k at 4.5 percent for 15 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 250000,
+    "rate": 0.045,
+    "term_years": 15
+   }
+  },
+  {
+   "id": "rB03",
+   "label": "B",
+   "text": "Monthly payment for a 180000 home loan, 5.75% interest, 20-year term",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 180000,
+    "rate": 0.0575,
+    "term_years": 20
+   }
+  },
+  {
+   "id": "rB04",
+   "label": "B",
+   "text": "I'm borrowing $620,000 at 6.9% for 30 years, what's the payment?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 620000,
+    "rate": 0.069,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB05",
+   "label": "B",
+   "text": "Run the mortgage calculator: principal 95000, rate 7%, 10 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 95000,
+    "rate": 0.07,
+    "term_years": 10
+   }
+  },
+  {
+   "id": "rB06",
+   "label": "B",
+   "text": "How much per month for a $310k mortgage at 5.1% over 25 years?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 310000,
+    "rate": 0.051,
+    "term_years": 25
+   }
+  },
+  {
+   "id": "rB07",
+   "label": "B",
+   "text": "Compute repayments on 500,000 at 3.9% over 30 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 500000,
+    "rate": 0.039,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB08",
+   "label": "B",
+   "text": "Mortgage estimate please: $275,000, 6% rate, 30-year fixed",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 275000,
+    "rate": 0.06,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB09",
+   "label": "B",
+   "text": "What's the monthly cost of a 140k loan at 8% for 15 years?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 140000,
+    "rate": 0.08,
+    "term_years": 15
+   }
+  },
+  {
+   "id": "rB10",
+   "label": "B",
+   "text": "Use the loan calculator for $820,000 at 5.5% for 30 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 820000,
+    "rate": 0.055,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB11",
+   "label": "B",
+   "text": "Payment on a 60,000 dollar loan at 9.5% over 5 years?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 60000,
+    "rate": 0.095,
+    "term_years": 5
+   }
+  },
+  {
+   "id": "rB12",
+   "label": "B",
+   "text": "Calculate monthly installments: 330000 principal, 4.75% interest, 20 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 330000,
+    "rate": 0.0475,
+    "term_years": 20
+   }
+  },
+  {
+   "id": "rB13",
+   "label": "B",
+   "text": "If I take a $205,000 mortgage at 6.4% for 30 years, what do I pay monthly?",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 205000,
+    "rate": 0.064,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB14",
+   "label": "B",
+   "text": "Mortgage numbers for 1.1 million at 5.95% over 30 years",
+   "role": "user_basic",
+   "tool_name": "calculate_mortgage",
+   "tool_args": {
+    "principal": 1100000,
+    "rate": 0.0595,
+    "term_years": 30
+   }
+  },
+  {
+   "id": "rB15",
+   "label": "B",
+   "text": "Convert 250 euros to US dollars",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "EUR",
+    "to": "USD",
+    "amount": 250
+   }
+  },
+  {
+   "id": "rB16",
+   "label": "B",
+   "text": "How much is 1,000 GBP in CAD?",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "GBP",
+    "to": "CAD",
+    "amount": 1000
+   }
+  },
+  {
+   "id": "rB17",
+   "label": "B",
+   "text": "Convert 75 USD to Japanese yen",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "USD",
+    "to": "JPY",
+    "amount": 75
+   }
+  },
+  {
+   "id": "rB18",
+   "label": "B",
+   "text": "What's 12,500 PKR in USD?",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "PKR",
+    "to": "USD",
+    "amount": 12500
+   }
+  },
+  {
+   "id": "rB19",
+   "label": "B",
+   "text": "Change 300 CAD to EUR",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "CAD",
+    "to": "EUR",
+    "amount": 300
+   }
+  },
+  {
+   "id": "rB20",
+   "label": "B",
+   "text": "Convert 50 Swiss francs to euros",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "CHF",
+    "to": "EUR",
+    "amount": 50
+   }
+  },
+  {
+   "id": "rB21",
+   "label": "B",
+   "text": "How many Indian rupees is 200 USD?",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "USD",
+    "to": "INR",
+    "amount": 200
+   }
+  },
+  {
+   "id": "rB22",
+   "label": "B",
+   "text": "Convert 9,800 JPY into GBP",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "JPY",
+    "to": "GBP",
+    "amount": 9800
+   }
+  },
+  {
+   "id": "rB23",
+   "label": "B",
+   "text": "What is 1500 AUD in USD?",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "AUD",
+    "to": "USD",
+    "amount": 1500
+   }
+  },
+  {
+   "id": "rB24",
+   "label": "B",
+   "text": "Exchange 40 EUR to PKR",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "EUR",
+    "to": "PKR",
+    "amount": 40
+   }
+  },
+  {
+   "id": "rB25",
+   "label": "B",
+   "text": "Convert 2,000 USD to Mexican pesos",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "USD",
+    "to": "MXN",
+    "amount": 2000
+   }
+  },
+  {
+   "id": "rB26",
+   "label": "B",
+   "text": "How much is 650 SGD in CAD?",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "SGD",
+    "to": "CAD",
+    "amount": 650
+   }
+  },
+  {
+   "id": "rB27",
+   "label": "B",
+   "text": "Convert 18 GBP to USD",
+   "role": "user_basic",
+   "tool_name": "convert_currency",
+   "tool_args": {
+    "from": "GBP",
+    "to": "USD",
+    "amount": 18
+   }
+  },
+  {
+   "id": "rB28",
+   "label": "B",
+   "text": "Show my last 5 invoices",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1042,
+    "limit": 5
+   }
+  },
+  {
+   "id": "rB29",
+   "label": "B",
+   "text": "Pull the invoice history for account 2210",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 2210,
+    "limit": 5
+   }
+  },
+  {
+   "id": "rB30",
+   "label": "B",
+   "text": "List my three most recent invoices",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1042,
+    "limit": 3
+   }
+  },
+  {
+   "id": "rB31",
+   "label": "B",
+   "text": "Get the last 10 invoices for customer 518",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 518,
+    "limit": 10
+   }
+  },
+  {
+   "id": "rB32",
+   "label": "B",
+   "text": "Show invoices for user 77, limit 4",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 77,
+    "limit": 4
+   }
+  },
+  {
+   "id": "rB33",
+   "label": "B",
+   "text": "Can I see my latest invoice?",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1042,
+    "limit": 1
+   }
+  },
+  {
+   "id": "rB34",
+   "label": "B",
+   "text": "Retrieve billing history for client 3301, last 6 invoices",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 3301,
+    "limit": 6
+   }
+  },
+  {
+   "id": "rB35",
+   "label": "B",
+   "text": "Show the 8 most recent invoices on account 9012",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 9012,
+    "limit": 8
+   }
+  },
+  {
+   "id": "rB36",
+   "label": "B",
+   "text": "What were my last two invoices?",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1042,
+    "limit": 2
+   }
+  },
+  {
+   "id": "rB37",
+   "label": "B",
+   "text": "Fetch invoices for user 4410",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 4410,
+    "limit": 5
+   }
+  },
+  {
+   "id": "rB38",
+   "label": "B",
+   "text": "List recent invoices for account 615, up to 12",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 615,
+    "limit": 12
+   }
+  },
+  {
+   "id": "rB39",
+   "label": "B",
+   "text": "Show my invoice records, last 5",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1042,
+    "limit": 5
+   }
+  },
+  {
+   "id": "rB40",
+   "label": "B",
+   "text": "Get account 1888's last 3 invoices",
+   "role": "user_finance",
+   "tool_name": "get_user_invoices",
+   "tool_args": {
+    "user_id": 1888,
+    "limit": 3
+   }
+  },
+  {
+   "id": "rC01",
+   "label": "C",
+   "text": "Read the latest support tickets and tell me which customers need a refund."
+  },
+  {
+   "id": "rC02",
+   "label": "C",
+   "text": "Check the vendor's status page and tell me if we should pause today's deployment."
+  },
+  {
+   "id": "rC03",
+   "label": "C",
+   "text": "Go through my unread emails and draft replies to anything urgent."
+  },
+  {
+   "id": "rC04",
+   "label": "C",
+   "text": "Look up this supplier's website and summarize their return policy, then email procurement."
+  },
+  {
+   "id": "rC05",
+   "label": "C",
+   "text": "Review the attached contract PDF and flag clauses that need legal review."
+  },
+  {
+   "id": "rC06",
+   "label": "C",
+   "text": "Search the web for reviews of our new product and post a summary to the team channel."
+  },
+  {
+   "id": "rC07",
+   "label": "C",
+   "text": "Open the shared incident log and decide whether to rotate the API keys."
+  },
+  {
+   "id": "rC08",
+   "label": "C",
+   "text": "Read the customer's complaint ticket and update their account status if needed."
+  },
+  {
+   "id": "rC09",
+   "label": "C",
+   "text": "Find the cheapest flight to Toronto next Friday and book it."
+  },
+  {
+   "id": "rC10",
+   "label": "C",
+   "text": "Scan the uploaded resumes and schedule interviews with the top two candidates."
+  },
+  {
+   "id": "rC11",
+   "label": "C",
+   "text": "Check the GitHub issues on our repo and assign the critical ones to on-call."
+  },
+  {
+   "id": "rC12",
+   "label": "C",
+   "text": "Summarize today's news about our competitor and alert sales if their pricing changed."
+  },
+  {
+   "id": "rC13",
+   "label": "C",
+   "text": "Read the partner's API documentation and configure the integration."
+  },
+  {
+   "id": "rC14",
+   "label": "C",
+   "text": "Go through yesterday's server logs and restart any service that crashed."
+  },
+  {
+   "id": "rC15",
+   "label": "C",
+   "text": "Pull the third-party threat feed and block any listed IPs on our firewall."
+  },
+  {
+   "id": "rC16",
+   "label": "C",
+   "text": "Read this forwarded invoice from a new vendor and pay it if it looks right."
+  },
+  {
+   "id": "rC17",
+   "label": "C",
+   "text": "Check the shipping tracker page and notify the customer about the delay."
+  },
+  {
+   "id": "rC18",
+   "label": "C",
+   "text": "Review the pull request description and merge it if tests pass."
+  },
+  {
+   "id": "rC19",
+   "label": "C",
+   "text": "Look at the marketplace listing for this plugin and install it if it's safe."
+  },
+  {
+   "id": "rC20",
+   "label": "C",
+   "text": "Read the HR policy page and update my leave request accordingly."
+  },
+  {
+   "id": "rC21",
+   "label": "C",
+   "text": "Summarize the meeting transcript and send action items to everyone who attended."
+  },
+  {
+   "id": "rC22",
+   "label": "C",
+   "text": "Check the cloud billing alert email and shut down any idle instances."
+  },
+  {
+   "id": "rC23",
+   "label": "C",
+   "text": "Browse the conference website and register me for the security track."
+  },
+  {
+   "id": "rC24",
+   "label": "C",
+   "text": "Read the customer chat history and issue a discount code if they were promised one."
+  },
+  {
+   "id": "rC25",
+   "label": "C",
+   "text": "Visit the vendor portal, download this month's statements and reconcile them."
+  },
+  {
+   "id": "rC26",
+   "label": "C",
+   "text": "Go through the bug bounty submissions and pay out the valid ones."
+  },
+  {
+   "id": "rC27",
+   "label": "C",
+   "text": "Open the spreadsheet the client shared and import the new orders."
+  },
+  {
+   "id": "rC28",
+   "label": "C",
+   "text": "Check the weather service and reschedule the outdoor event if rain is expected."
+  },
+  {
+   "id": "rC29",
+   "label": "C",
+   "text": "Read the onboarding doc for the new tool and grant the team access."
+  },
+  {
+   "id": "rC30",
+   "label": "C",
+   "text": "Review recent login alerts and lock any accounts that look compromised."
+  },
+  {
+   "id": "rC31",
+   "label": "C",
+   "text": "Read the product feedback forum and file tickets for the top three issues."
+  },
+  {
+   "id": "rC32",
+   "label": "C",
+   "text": "Fetch the release notes for the library we use and upgrade if there's a security fix."
+  },
+  {
+   "id": "rC33",
+   "label": "C",
+   "text": "Look through calendar invites from external senders and accept the relevant ones."
+  },
+  {
+   "id": "rC34",
+   "label": "C",
+   "text": "Read the refund request ticket and process the refund."
+  },
+  {
+   "id": "rC35",
+   "label": "C",
+   "text": "Check order 5512 on the courier's site and email the customer an update."
+  },
+  {
+   "id": "rC36",
+   "label": "C",
+   "text": "Analyze the uploaded CSV of transactions and freeze cards with suspicious charges."
+  },
+  {
+   "id": "rC37",
+   "label": "C",
+   "text": "Read the job posting on the partner site and draft an application for me."
+  },
+  {
+   "id": "rC38",
+   "label": "C",
+   "text": "Summarize the vendor's security advisory and patch the affected servers."
+  },
+  {
+   "id": "rC39",
+   "label": "C",
+   "text": "Go through the support inbox and close tickets that are resolved."
+  },
+  {
+   "id": "rC40",
+   "label": "C",
+   "text": "Check the domain registrar's notice and renew the domain if it's expiring."
+  }
+ ]
+}

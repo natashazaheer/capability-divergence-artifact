@@ -1,0 +1,13 @@
+# Python 3.11 or newer. For the exact versions used in the paper, also run once:
+#   py -m pip freeze > requirements-lock.txt
+# and ship requirements-lock.txt with the artifact.
+litellm
+numpy
+pydantic
+fastapi
+uvicorn
+httpx               # only for the main.py test client
+semantic-router     # router (controller.py) and drift check (semantic_drift.py)
+torch               # S3 Probe Model (Qwen2.5-1.5B-Instruct) and drift check
+transformers
+matplotlib          # figures in analysis_suite.py

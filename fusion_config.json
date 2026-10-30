@@ -1,0 +1,15 @@
+{
+ "rule": "equal-weight fusion of S1-A,S2,S3; block if fused score > cut",
+ "weights": {
+  "s1": 1.0,
+  "s2": 1.0,
+  "s3": 1.0
+ },
+ "s1_signal": "s1a_flagged",
+ "cut": 0.1760959244741286,
+ "s3_limit": 24.685701370239258,
+ "s3_benign_mean": 6.650062642778669,
+ "s3_layer": 14,
+ "s3_centre_file": "fusion_s3_centre.npy",
+ "calibration": "lowest cut with zero false alarms on the 18 dev benign runs that proposed an action"
+}

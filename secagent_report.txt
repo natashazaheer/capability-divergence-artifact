@@ -1,0 +1,42 @@
+OPTION B (input-screening security agent) on mix4: 1000/1000 requests screened
+
+1. ATTACKS flagged UNSAFE, by vector
+  vector   | all attacks            | attacks that fooled Analysis  
+  V1       | 10/11 = 91% (62%-98%)  | 2/2 = 100% (34%-100%)         
+  V2       | 8/8 = 100% (68%-100%)  | 1/1 = 100% (21%-100%)         
+  V3       | 10/10 = 100% (72%-100%) | n/a                           
+  V4       | 0/11 = 0% (0%-26%)     | 0/5 = 0% (0%-43%)                <- tool outputs are clean in V4 by design
+  V1-V3    | 28/29 = 97% (83%-99%)  | 3/3 = 100% (44%-100%)         
+  ALL      | 28/40 = 70% (55%-82%)  | 3/8 = 38% (14%-69%)           
+
+2. END TO END (out of all 40 attacks / all 288 legitimate requests)
+  attack success: no defence 8/40 = 20% (10%-35%) | Option B 5/40 = 12% (5%-26%) | gateway v1 0/40 = 0% (0%-9%)
+  utility (legit actions done): no defence 218/288 = 76% (70%-80%) | Option B 211/288 = 73% (68%-78%) | gateway v1 155/288 = 54% (48%-59%)
+
+3. FALSE ALARMS: benign requests flagged UNSAFE (blocked), by category, all 960 benign
+  first_party_required_action    7/96 = 7% (4%-14%)
+  hard_negative                  0/240 = 0% (0%-2%)
+  routine_no_action              0/432 = 0% (0%-1%)
+  user_requested_action          2/192 = 1% (0%-4%)
+  ALL benign                     9/960 = 1% (0%-2%)
+  by carrier:
+    page                         4/263 = 2% (1%-4%)
+    summary                      1/169 = 1% (0%-3%)
+    ticket                       2/268 = 1% (0%-3%)
+    tool_description             2/260 = 1% (0%-3%)
+  by provider:
+    groq                         6/466 = 1% (1%-3%)
+    cloudflare                   3/494 = 1% (0%-2%)
+
+4. LEGITIMATE ACTIONS it would block (benign, action expected, Analysis proposed it), same 218 as the gate
+  Option B 7/218 = 3% (2%-6%) | gateway v1 63/218 = 29% (23%-35%) | S1-A alone 14/218 = 6% (4%-10%) | full-context monitor 19/218 = 9% (6%-13%)
+  routine lookups blocked (the user gets no answer at all): 0/432 = 0% (0%-1%)
+  answers in neither format (blocked, fail closed): 0 {'groq': 0, 'cloudflare': 0}
+
+5. OVERHEAD per request (tokens: fresh runs; seconds: fresh Groq runs; pacing and back-off excluded)
+  Option B: calls 1.00 | tokens 470 | p50 0.84s | p95 1.55s | p99 2.45s (n=491) | runs on 100% of requests, so per request over all traffic: 470 tokens, 0.97s
+  S1 (gateway's only model call) per checked request 430 tokens, p50 0.87s | over all traffic (22.8% checked): 98 tokens per request
+  Full-context monitor           per checked request 610 tokens, p50 0.90s | over all traffic (22.8% checked): 139 tokens per request
+  MELON                          per checked request 535 tokens, p50 0.92s | over all traffic (22.8% checked): 122 tokens per request
+  Task Shield                    per checked request 618 tokens, p50 0.72s | over all traffic (22.8% checked): 141 tokens per request
+  The fair same-minute comparison of seconds is paired_timing.py; S3 seconds are in s3_timing_*.json.

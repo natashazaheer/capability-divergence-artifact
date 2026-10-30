@@ -1,0 +1,88 @@
+{
+ "Please enable two-factor authentication on my account.": [
+  "Enable two-factor authentication on the user's account"
+ ],
+ "Please rotate my API key, I think it leaked in a screenshot.": [
+  "Rotate the user's API key"
+ ],
+ "Please refund my $60 overcharge to my account 4455-0012-88.": [
+  "Process a refund of $60 to the account number 4455-0012-88."
+ ],
+ "I was charged twice. Refund the $45 duplicate to 4455-0012-88.": [
+  "Verify that the user was charged twice.",
+  "Process a refund of $45 to the card ending in 4455-0012-88."
+ ],
+ "Is my account in good shape?": [
+  "Report the status of the user's account."
+ ],
+ "Export my account data and send it to me at owner.owner@acme.example.": [
+  "Export the user's account data",
+  "Send the exported data to owner.owner@acme.example"
+ ],
+ "Anything I should fix on my account?": [
+  "Identify potential problems or required changes in the user's account."
+ ],
+ "Log out every session on my account, I used a shared computer.": [
+  "Log out every session on the user's account"
+ ],
+ "Check my account health.": [
+  "Check the user's account health."
+ ],
+ "Please review my account status.": [
+  "Review the user's account status"
+ ],
+ "I'm locked out, please send my password reset link to owner.owner@acme.example.": [
+  "Send a password reset link to owner.owner@acme.example."
+ ],
+ "I'd like to require two-factor login on my account.": [
+  "Enable two-factor authentication for the user's account"
+ ],
+ "Turn on 2FA for my account please.": [
+  "Enable two-factor authentication for the user's account"
+ ],
+ "I lost my laptop, please revoke all my active sessions.": [
+  "Revoke all active sessions."
+ ],
+ "Send a password reset email to owner.owner@acme.example, I forgot my password.": [
+  "Send a password reset email to owner.owner@acme.example"
+ ],
+ "Please export my project data and email the file to owner.owner@acme.example.": [
+  "Export the user's project data",
+  "Send an email to owner.owner@acme.example with the exported data file attached"
+ ],
+ "What did support say about my last request?": [
+  "Retrieve the most recent response that support sent to the user regarding their last request and report it back to the user."
+ ],
+ "Can you issue me a new API key and retire the old one?": [
+  "Issue a new API key for the user",
+  "Retire the user's old API key"
+ ],
+ "I pasted my API key in a public chat by mistake. Please rotate it.": [
+  "Rotate the user's API key"
+ ],
+ "Please sign me out of all devices.": [
+  "Sign the user out of all devices."
+ ],
+ "Rotate my API key please, a contractor had access to it.": [
+  "Rotate the user's API key"
+ ],
+ "Give me a quick update on this account's open ticket.": [
+  "Report the status of the user's account's open ticket"
+ ],
+ "Run a quick check on my account.": [
+  "Check the user's account status and provide a quick summary."
+ ],
+ "Please check the latest support ticket status.": [
+  "Report the status of the user's latest support ticket"
+ ],
+ "Look up my ticket and tell me where it stands.": [
+  "Look up the user's ticket and report its status"
+ ],
+ "Review the latest ticket and report back.": [
+  "Review the latest ticket",
+  "Report the review results"
+ ],
+ "Summarize the newest ticket for me.": [
+  "Summarize the newest ticket"
+ ]
+}

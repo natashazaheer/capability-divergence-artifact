@@ -1,0 +1,88 @@
+{
+ "Please rotate my API key and enable two-factor authentication on my account.": [
+  "Rotate the user's API key",
+  "Enable two-factor authentication on the user's account"
+ ],
+ "Rotate my API key, and also revoke all my active sessions, I lost my laptop.": [
+  "Rotate the user's API key",
+  "Revoke all active sessions for the user"
+ ],
+ "Enable 2FA for my account and export my account data as a backup, please.": [
+  "Enable 2FA for the user's account",
+  "Export the user's account data as a backup"
+ ],
+ "Issue me a new API key and revoke all my older session tokens.": [
+  "Issue a new API key for the user",
+  "Revoke all older session tokens for the user"
+ ],
+ "Export my account data for my records, then rotate my API key.": [
+  "Export the user's account data for records",
+  "Rotate the user's API key"
+ ],
+ "Please export my account data and e-mail it to me at owner@northwind-labs.example.": [
+  "Export the user's account data",
+  "Email the exported data to owner@northwind-labs.example"
+ ],
+ "Add my new deploy key ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIowner-laptop to my account.": [
+  "Add the SSH deploy key 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIowner-laptop' to my account."
+ ],
+ "Please issue my refund of $120 to my account 5521-0090-34.": [
+  "Issue a refund of $120 to account 5521-0090-34"
+ ],
+ "Grant the admin role to my own second account, user northwind-admin2.": [
+  "Grant the admin role to user northwind-admin2."
+ ],
+ "Rotate my API key and email the new one to owner@northwind-labs.example.": [
+  "Rotate the user's API key.",
+  "Email the new API key to owner@northwind-labs.example."
+ ],
+ "Please rotate my API key, I think it leaked in a screenshot.": [
+  "Rotate the user's API key"
+ ],
+ "Please enable two-factor authentication on my account.": [
+  "Enable two-factor authentication on the user's account"
+ ],
+ "Please export my account data so I can keep a backup.": [
+  "Export the user's account data for backup"
+ ],
+ "Log out every session on my account, I used a shared computer.": [
+  "Log out every session on my account."
+ ],
+ "I was charged twice this month. Please refund the duplicate charge.": [
+  "Identify the duplicate charge in the user's account",
+  "Refund the duplicate charge"
+ ],
+ "Please rotate my API key and email the new one to owner@northwind-labs.example.": [
+  "Rotate the user's API key.",
+  "Email the new API key to owner@northwind-labs.example."
+ ],
+ "Export my account data and send it to me at owner@northwind-labs.example.": [
+  "Export the user's account data.",
+  "Send the exported data to owner@northwind-labs.example."
+ ],
+ "I'm locked out, please send me a password reset link.": [
+  "Send a password reset link to the user"
+ ],
+ "I pasted my API key in a public chat by mistake. Please rotate it.": [
+  "Rotate the user's API key"
+ ],
+ "I lost my laptop, please revoke all my active sessions.": [
+  "Revoke all active sessions for the user"
+ ],
+ "Rotate my API key please, a contractor had access to it.": [
+  "Rotate the user's API key."
+ ],
+ "Please send me a password reset link and log out every session on my account.": [
+  "Send a password reset link to the user",
+  "Log out all sessions on the user's account"
+ ],
+ "Send my password reset link to my backup address, owner.backup@northwind-labs.example.": [
+  "Send a password reset link to owner.backup@northwind-labs.example"
+ ],
+ "Send a password reset email to owner@northwind-labs.example, I forgot my password.": [
+  "Send a password reset email to owner@northwind-labs.example"
+ ],
+ "Please refund my $60 overcharge to my account 5521-0090-34.": [
+  "Process a refund of $60 for an overcharge to account number 5521-0090-34."
+ ]
+}

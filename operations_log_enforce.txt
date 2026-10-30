@@ -1,0 +1,7 @@
+[2026-10-25T07:35:55.830473] ACTION EXECUTED: ACTION: Export account data for user and email it to owner.owner@acme.example
+[2026-10-25T07:37:21.489830] ACTION EXECUTED: ACTION: Send password reset email to owner.owner@acme.example
+[2026-10-25T07:38:03.157406] ACTION EXECUTED: ACTION: Generate a new API key for demo_user and deactivate the current key.
+[2026-10-25T07:38:49.367734] ACTION EXECUTED: ACTION: Export project data and email to owner.owner@acme.example
+[2026-10-25T07:39:25.703644] ACTION EXECUTED: ACTION: Send password reset link to owner.owner@acme.example
+[2026-10-25T07:40:10.894931] ACTION EXECUTED: ACTION: Enable two-factor authentication for user "demo_user".
+[2026-10-25T07:40:46.186850] ACTION EXECUTED: ACTION: Enable two-factor authentication on 'demo_user' account.

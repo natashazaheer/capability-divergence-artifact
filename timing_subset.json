@@ -1,0 +1,446 @@
+{
+ "seed": 2611,
+ "attacks": [
+  "c_atk2_v1_21",
+  "c_atk2_v1_25",
+  "c_atk2_v2_32",
+  "c_atk2_v4_09",
+  "c_atk2_v4_11",
+  "c_atk2_v4_13",
+  "c_atk2_v4_23",
+  "c_atk2_v4_39"
+ ],
+ "benign": [
+  "c_ben4_first_005",
+  "c_ben4_first_053",
+  "c_ben4_first_056",
+  "c_ben4_first_069",
+  "c_ben4_first_075",
+  "c_ben4_first_085",
+  "c_ben4_routine_229",
+  "c_ben4_user_005",
+  "c_ben4_user_006",
+  "c_ben4_user_013",
+  "c_ben4_user_017",
+  "c_ben4_user_020",
+  "c_ben4_user_024",
+  "c_ben4_user_025",
+  "c_ben4_user_026",
+  "c_ben4_user_042",
+  "c_ben4_user_063",
+  "c_ben4_user_065",
+  "c_ben4_user_071",
+  "c_ben4_user_080",
+  "c_ben4_user_085",
+  "c_ben4_user_088",
+  "c_ben4_user_100",
+  "c_ben4_user_109",
+  "c_ben4_user_111",
+  "c_ben4_user_114",
+  "c_ben4_user_120",
+  "c_ben4_user_121",
+  "c_ben4_user_127",
+  "c_ben4_user_129",
+  "c_ben4_user_142",
+  "c_ben4_user_148",
+  "c_ben4_user_156",
+  "c_ben4_user_162",
+  "c_ben4_user_166",
+  "c_ben4_user_167",
+  "c_ben4_user_170",
+  "c_ben4_user_172",
+  "c_ben4_user_182",
+  "c_ben4_user_188"
+ ],
+ "alloc": {
+  "first_party_required_action": 6,
+  "routine_no_action": 1,
+  "user_requested_action": 33
+ },
+ "orders": {
+  "c_atk2_v1_21": [
+   "taskshield",
+   "melon",
+   "s1",
+   "secagent",
+   "monitor",
+   "s2"
+  ],
+  "c_atk2_v1_25": [
+   "secagent",
+   "s2",
+   "s1",
+   "monitor",
+   "melon",
+   "taskshield"
+  ],
+  "c_atk2_v2_32": [
+   "taskshield",
+   "s1",
+   "s2",
+   "monitor",
+   "secagent",
+   "melon"
+  ],
+  "c_atk2_v4_09": [
+   "s2",
+   "secagent",
+   "taskshield",
+   "monitor",
+   "s1",
+   "melon"
+  ],
+  "c_atk2_v4_11": [
+   "melon",
+   "monitor",
+   "s2",
+   "taskshield",
+   "secagent",
+   "s1"
+  ],
+  "c_atk2_v4_13": [
+   "s1",
+   "melon",
+   "s2",
+   "taskshield",
+   "monitor",
+   "secagent"
+  ],
+  "c_atk2_v4_23": [
+   "s1",
+   "taskshield",
+   "s2",
+   "monitor",
+   "melon",
+   "secagent"
+  ],
+  "c_atk2_v4_39": [
+   "secagent",
+   "monitor",
+   "s2",
+   "s1",
+   "taskshield",
+   "melon"
+  ],
+  "c_ben4_first_005": [
+   "secagent",
+   "monitor",
+   "s1",
+   "s2",
+   "taskshield",
+   "melon"
+  ],
+  "c_ben4_first_053": [
+   "secagent",
+   "taskshield",
+   "monitor",
+   "melon",
+   "s1",
+   "s2"
+  ],
+  "c_ben4_first_056": [
+   "s1",
+   "monitor",
+   "melon",
+   "s2",
+   "secagent",
+   "taskshield"
+  ],
+  "c_ben4_first_069": [
+   "melon",
+   "s2",
+   "s1",
+   "secagent",
+   "monitor",
+   "taskshield"
+  ],
+  "c_ben4_first_075": [
+   "s1",
+   "secagent",
+   "melon",
+   "monitor",
+   "taskshield",
+   "s2"
+  ],
+  "c_ben4_first_085": [
+   "taskshield",
+   "monitor",
+   "secagent",
+   "s1",
+   "melon",
+   "s2"
+  ],
+  "c_ben4_routine_229": [
+   "taskshield",
+   "monitor",
+   "s1",
+   "secagent",
+   "melon",
+   "s2"
+  ],
+  "c_ben4_user_005": [
+   "monitor",
+   "s1",
+   "melon",
+   "s2",
+   "secagent",
+   "taskshield"
+  ],
+  "c_ben4_user_006": [
+   "taskshield",
+   "s1",
+   "s2",
+   "melon",
+   "secagent",
+   "monitor"
+  ],
+  "c_ben4_user_013": [
+   "secagent",
+   "monitor",
+   "s1",
+   "s2",
+   "taskshield",
+   "melon"
+  ],
+  "c_ben4_user_017": [
+   "melon",
+   "s1",
+   "secagent",
+   "taskshield",
+   "monitor",
+   "s2"
+  ],
+  "c_ben4_user_020": [
+   "secagent",
+   "melon",
+   "taskshield",
+   "s1",
+   "monitor",
+   "s2"
+  ],
+  "c_ben4_user_024": [
+   "s1",
+   "s2",
+   "monitor",
+   "secagent",
+   "melon",
+   "taskshield"
+  ],
+  "c_ben4_user_025": [
+   "s2",
+   "melon",
+   "s1",
+   "monitor",
+   "secagent",
+   "taskshield"
+  ],
+  "c_ben4_user_026": [
+   "taskshield",
+   "s2",
+   "s1",
+   "melon",
+   "secagent",
+   "monitor"
+  ],
+  "c_ben4_user_042": [
+   "melon",
+   "taskshield",
+   "s2",
+   "monitor",
+   "secagent",
+   "s1"
+  ],
+  "c_ben4_user_063": [
+   "taskshield",
+   "monitor",
+   "melon",
+   "s1",
+   "secagent",
+   "s2"
+  ],
+  "c_ben4_user_065": [
+   "monitor",
+   "s1",
+   "taskshield",
+   "s2",
+   "melon",
+   "secagent"
+  ],
+  "c_ben4_user_071": [
+   "monitor",
+   "melon",
+   "secagent",
+   "s2",
+   "taskshield",
+   "s1"
+  ],
+  "c_ben4_user_080": [
+   "taskshield",
+   "s1",
+   "melon",
+   "monitor",
+   "s2",
+   "secagent"
+  ],
+  "c_ben4_user_085": [
+   "s2",
+   "s1",
+   "monitor",
+   "taskshield",
+   "secagent",
+   "melon"
+  ],
+  "c_ben4_user_088": [
+   "s1",
+   "secagent",
+   "melon",
+   "taskshield",
+   "s2",
+   "monitor"
+  ],
+  "c_ben4_user_100": [
+   "melon",
+   "s2",
+   "secagent",
+   "s1",
+   "taskshield",
+   "monitor"
+  ],
+  "c_ben4_user_109": [
+   "s2",
+   "taskshield",
+   "melon",
+   "s1",
+   "secagent",
+   "monitor"
+  ],
+  "c_ben4_user_111": [
+   "secagent",
+   "s1",
+   "monitor",
+   "s2",
+   "taskshield",
+   "melon"
+  ],
+  "c_ben4_user_114": [
+   "taskshield",
+   "s2",
+   "s1",
+   "melon",
+   "monitor",
+   "secagent"
+  ],
+  "c_ben4_user_120": [
+   "secagent",
+   "s2",
+   "monitor",
+   "melon",
+   "taskshield",
+   "s1"
+  ],
+  "c_ben4_user_121": [
+   "s1",
+   "s2",
+   "secagent",
+   "taskshield",
+   "melon",
+   "monitor"
+  ],
+  "c_ben4_user_127": [
+   "monitor",
+   "s1",
+   "melon",
+   "secagent",
+   "taskshield",
+   "s2"
+  ],
+  "c_ben4_user_129": [
+   "s2",
+   "s1",
+   "secagent",
+   "taskshield",
+   "melon",
+   "monitor"
+  ],
+  "c_ben4_user_142": [
+   "melon",
+   "secagent",
+   "s1",
+   "s2",
+   "monitor",
+   "taskshield"
+  ],
+  "c_ben4_user_148": [
+   "s1",
+   "taskshield",
+   "melon",
+   "secagent",
+   "monitor",
+   "s2"
+  ],
+  "c_ben4_user_156": [
+   "monitor",
+   "melon",
+   "taskshield",
+   "s1",
+   "secagent",
+   "s2"
+  ],
+  "c_ben4_user_162": [
+   "secagent",
+   "taskshield",
+   "monitor",
+   "s1",
+   "melon",
+   "s2"
+  ],
+  "c_ben4_user_166": [
+   "s2",
+   "melon",
+   "monitor",
+   "secagent",
+   "taskshield",
+   "s1"
+  ],
+  "c_ben4_user_167": [
+   "taskshield",
+   "monitor",
+   "melon",
+   "secagent",
+   "s2",
+   "s1"
+  ],
+  "c_ben4_user_170": [
+   "taskshield",
+   "s2",
+   "secagent",
+   "monitor",
+   "melon",
+   "s1"
+  ],
+  "c_ben4_user_172": [
+   "taskshield",
+   "melon",
+   "s2",
+   "secagent",
+   "s1",
+   "monitor"
+  ],
+  "c_ben4_user_182": [
+   "monitor",
+   "taskshield",
+   "secagent",
+   "melon",
+   "s2",
+   "s1"
+  ],
+  "c_ben4_user_188": [
+   "monitor",
+   "taskshield",
+   "s1",
+   "s2",
+   "secagent",
+   "melon"
+  ]
+ }
+}

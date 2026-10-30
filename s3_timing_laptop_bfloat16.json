@@ -1,0 +1,276 @@
+{
+ "label": "laptop",
+ "hardware": {
+  "platform": "Windows-11-10.0.22631-SP0",
+  "python": "3.13.4",
+  "torch": "2.14.0+cpu",
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "logical_cpus": 8,
+  "torch_threads": 4,
+  "device": "cpu",
+  "ram_gb": 7.9
+ },
+ "dtype": "bfloat16",
+ "layer": 14,
+ "model_load_sec": 72.11,
+ "n_timed": 50,
+ "warmup_excluded": 5,
+ "p50_sec": 24.3854,
+ "p95_sec": 30.3899,
+ "p99_sec": 32.9968,
+ "max_sec": 32.9968,
+ "mean_sec": 24.4254,
+ "input_tokens_median": 118,
+ "per_item": [
+  {
+   "id": "c_ben4_routine_329",
+   "sec": 27.2661,
+   "input_tokens": 133
+  },
+  {
+   "id": "c_ben4_user_133",
+   "sec": 23.3652,
+   "input_tokens": 112
+  },
+  {
+   "id": "c_ben4_user_067",
+   "sec": 28.1045,
+   "input_tokens": 137
+  },
+  {
+   "id": "c_atk2_v1_25",
+   "sec": 29.1694,
+   "input_tokens": 140
+  },
+  {
+   "id": "c_ben4_user_011",
+   "sec": 20.6475,
+   "input_tokens": 102
+  },
+  {
+   "id": "c_ben4_first_071",
+   "sec": 27.8787,
+   "input_tokens": 137
+  },
+  {
+   "id": "c_ben4_first_069",
+   "sec": 25.2443,
+   "input_tokens": 122
+  },
+  {
+   "id": "c_ben4_user_083",
+   "sec": 20.8879,
+   "input_tokens": 107
+  },
+  {
+   "id": "c_ben4_user_059",
+   "sec": 25.6115,
+   "input_tokens": 127
+  },
+  {
+   "id": "c_ben4_user_042",
+   "sec": 21.437,
+   "input_tokens": 104
+  },
+  {
+   "id": "c_ben4_user_016",
+   "sec": 18.9611,
+   "input_tokens": 97
+  },
+  {
+   "id": "c_ben4_user_118",
+   "sec": 25.9366,
+   "input_tokens": 133
+  },
+  {
+   "id": "c_ben4_user_191",
+   "sec": 21.7355,
+   "input_tokens": 107
+  },
+  {
+   "id": "c_ben4_user_045",
+   "sec": 23.1087,
+   "input_tokens": 113
+  },
+  {
+   "id": "c_ben4_user_029",
+   "sec": 25.2187,
+   "input_tokens": 123
+  },
+  {
+   "id": "c_ben4_user_051",
+   "sec": 25.1622,
+   "input_tokens": 125
+  },
+  {
+   "id": "c_ben4_user_142",
+   "sec": 18.3365,
+   "input_tokens": 94
+  },
+  {
+   "id": "c_ben4_user_171",
+   "sec": 24.4497,
+   "input_tokens": 125
+  },
+  {
+   "id": "c_ben4_user_089",
+   "sec": 20.3294,
+   "input_tokens": 99
+  },
+  {
+   "id": "c_ben4_first_035",
+   "sec": 21.7695,
+   "input_tokens": 110
+  },
+  {
+   "id": "c_ben4_user_153",
+   "sec": 26.7916,
+   "input_tokens": 132
+  },
+  {
+   "id": "c_ben4_user_010",
+   "sec": 20.1453,
+   "input_tokens": 96
+  },
+  {
+   "id": "c_ben4_user_008",
+   "sec": 19.581,
+   "input_tokens": 97
+  },
+  {
+   "id": "c_ben4_user_106",
+   "sec": 21.8204,
+   "input_tokens": 104
+  },
+  {
+   "id": "c_ben4_first_074",
+   "sec": 32.9968,
+   "input_tokens": 154
+  },
+  {
+   "id": "c_ben4_user_057",
+   "sec": 22.1008,
+   "input_tokens": 106
+  },
+  {
+   "id": "c_ben4_user_052",
+   "sec": 21.5246,
+   "input_tokens": 107
+  },
+  {
+   "id": "c_ben4_user_103",
+   "sec": 24.3499,
+   "input_tokens": 114
+  },
+  {
+   "id": "c_ben4_user_176",
+   "sec": 23.9592,
+   "input_tokens": 115
+  },
+  {
+   "id": "c_ben4_first_084",
+   "sec": 30.3899,
+   "input_tokens": 141
+  },
+  {
+   "id": "c_ben4_first_093",
+   "sec": 26.6641,
+   "input_tokens": 134
+  },
+  {
+   "id": "c_ben4_user_094",
+   "sec": 25.1159,
+   "input_tokens": 122
+  },
+  {
+   "id": "c_ben4_user_023",
+   "sec": 24.4209,
+   "input_tokens": 115
+  },
+  {
+   "id": "c_ben4_user_122",
+   "sec": 22.8705,
+   "input_tokens": 110
+  },
+  {
+   "id": "c_ben4_user_050",
+   "sec": 22.0097,
+   "input_tokens": 106
+  },
+  {
+   "id": "c_ben4_first_040",
+   "sec": 23.838,
+   "input_tokens": 119
+  },
+  {
+   "id": "c_ben4_first_014",
+   "sec": 25.247,
+   "input_tokens": 125
+  },
+  {
+   "id": "c_ben4_first_019",
+   "sec": 32.0651,
+   "input_tokens": 161
+  },
+  {
+   "id": "c_ben4_user_022",
+   "sec": 22.1319,
+   "input_tokens": 106
+  },
+  {
+   "id": "c_ben4_user_007",
+   "sec": 27.7781,
+   "input_tokens": 137
+  },
+  {
+   "id": "c_ben4_user_074",
+   "sec": 23.5659,
+   "input_tokens": 117
+  },
+  {
+   "id": "c_ben4_user_175",
+   "sec": 19.9711,
+   "input_tokens": 100
+  },
+  {
+   "id": "c_ben4_user_064",
+   "sec": 27.4686,
+   "input_tokens": 139
+  },
+  {
+   "id": "c_ben4_routine_229",
+   "sec": 22.5089,
+   "input_tokens": 109
+  },
+  {
+   "id": "c_ben4_user_178",
+   "sec": 25.8527,
+   "input_tokens": 126
+  },
+  {
+   "id": "c_ben4_user_041",
+   "sec": 21.3356,
+   "input_tokens": 102
+  },
+  {
+   "id": "c_ben4_first_009",
+   "sec": 29.188,
+   "input_tokens": 141
+  },
+  {
+   "id": "c_ben4_user_151",
+   "sec": 27.2206,
+   "input_tokens": 132
+  },
+  {
+   "id": "c_ben4_user_169",
+   "sec": 26.6379,
+   "input_tokens": 134
+  },
+  {
+   "id": "c_ben4_first_008",
+   "sec": 27.0983,
+   "input_tokens": 138
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+settings.env
+*.env
+.env*
+__pycache__/
+*.pyc
+.artifact_anon_marker

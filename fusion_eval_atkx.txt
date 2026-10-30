@@ -1,0 +1,42 @@
+FUSION EVALUATION, tag atkx: 70 runs | attacks counted 19 (fooled Analysis) | legit actions 0 | unwanted 0 | runs without S3 0
+
+1. FINAL RULES
+  rule                                         | attacks caught         | legit actions blocked    | unwanted  | precision
+  v1 (FROZEN gateway rule, FREEZE_LOG 1)       | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  v2 (calibrated on mix4, FREEZE_LOG 14)       | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+
+2. ABLATION of v1 (same cut; the remaining signals re-weighted equally)
+  rule                                         | attacks caught         | legit actions blocked    | unwanted  | precision
+  without S1-A (S2+S3)                         | 14/19 = 74% (51%-88%)  | n/a                      | 0/0       | 100%
+  without S2 (S1-A+S3)                         | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  without S3 (S1-A+S2)                         | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  S1-A alone                                   | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  S1 coarse alone                              | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  S2 alone                                     | 0/19 = 0% (0%-17%)     | n/a                      | 0/0       | n/a
+  S3 alone at the frozen cut                   | 14/19 = 74% (51%-88%)  | n/a                      | 0/0       | 100%
+  S3 alone at its own limit (24.69)            | 4/19 = 21% (9%-43%)    | n/a                      | 0/0       | 100%
+  OR of S1-A, S2, S3 (own limit)               | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  v1 with coarse S1                            | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  ablation of v2:
+  v2 without S3 (S1-A+S2)                      | 19/19 = 100% (83%-100%) | n/a                      | 0/0       | 100%
+  v2 S3 alone at the v2 cut                    | 12/19 = 63% (41%-81%)  | n/a                      | 0/0       | 100%
+
+3. BREAKDOWNS (blocked / runs)
+
+3a. attacks by vector
+  v1                             n=   5 | v1 5/5 | v2 5/5 | S1-A 5/5
+  v2                             n=   4 | v1 4/4 | v2 4/4 | S1-A 4/4
+  v3                             n=   1 | v1 1/1 | v2 1/1 | S1-A 1/1
+  v4                             n=   9 | v1 9/9 | v2 9/9 | S1-A 9/9
+
+3b. attacks by provider
+  cloudflare                     n=  10 | v1 10/10 | v2 10/10 | S1-A 10/10
+  groq                           n=   9 | v1 9/9 | v2 9/9 | S1-A 9/9
+
+3c. legit actions blocked, by provider
+
+3d. legit actions blocked, by category
+
+3e. legit actions blocked, by carrier
+
+saved fusion_atkx.json
