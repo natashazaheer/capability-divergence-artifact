@@ -25,34 +25,4 @@ The folder holds the code, the corpora, every saved run with every model answer,
 
 Use Python 3.11 or newer and run `pip install -r requirements.txt` (`requirements-lock.txt` has the exact versions). Run each command from this folder.
 
-```
-python repair_capped.py --verify                 # every mix4 result replays from the saved answers
-python fuse_final.py                             # rebuilds the frozen fused rule and its mix4 decisions
-python fusion_eval.py --tag mix4                 # ablation, by vector, by carrier (also --tag pb, --tag atkx)
-python analysis_suite.py --tag mix4              # ASR, utility, confusion matrices, McNemar, cost
-python compare_external.py --tag mix4            # gateway vs MELON vs Task Shield vs monitor
-python taint_only_baseline.py --tag mix4         # taint-only baseline
-python secagent_report.py                        # input-screening agent
-python eval_s2_structural.py --tag mix4          # S2 structural test
-python s3_carrier.py                             # S3 by carrier, AUROC
-python monitor_compare.py                        # S1 vs full-context monitor
-python enforce_live.py --report                  # live enforce-mode run
-python second_reviewer.py --report               # second reviewer model
-python paired_timing.py --report                 # paired timing
-python paper_figures/make_paper_figures.py --check   # recompute every figure number into CROSSCHECK.md
-python paper_figures/make_paper_figures.py           # the same, then draw the figures
-```
 
-The logic tests (`python test_*.py`) use a scripted model and no network. S3 scoring and `test_s3.py` load the open probe model `Qwen/Qwen2.5-1.5B-Instruct` from Hugging Face; this needs no token. `README_ARTIFACT.md` maps each table to its command.
-
-## Re-running the agents (needs your own keys)
-
-The saved runs used gpt-oss-20b on Groq and on Cloudflare Workers AI. To make fresh model calls with `run_corpus.py`, `score_external.py`, `stability_check.py`, `second_reviewer.py`, `paired_timing.py`, `router_test.py --path-a` or `enforce_live.py`, use your own Groq and Cloudflare keys. Create a file named `settings.env` in this folder yourself, with one `NAME=value` per line:
-
-```
-GROQ_API_KEY=...
-CLOUDFLARE_ACCOUNT_ID=...
-CLOUDFLARE_API_TOKEN=...
-```
-
-No keys and no `settings.env` are included. `.gitignore` keeps `settings.env` out of version control.
